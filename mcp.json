@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "universal-messaging": {
+      "command": "go",
+      "args": ["run", "."],
+      "cwd": "/home/user/Desktop/universal-messaging-mcp",
+      "env": {
+        "MATTERMOST_WEBHOOK_URL": "https://your-mattermost.example.com/hooks/xxx",
+        "SLACK_WEBHOOK_URL": "https://hooks.slack.com/services/xxx/xxx/xxx",
+        "DISCORD_WEBHOOK_URL": "https://discord.com/api/webhooks/xxx/xxx"
+      }
+    }
+  }
+}

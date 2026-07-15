@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "universal-messaging": {
+      "command": "go",
+      "args": ["run", "."],
+      "cwd": "/home/darshan.parmar/Desktop/universal-messaging-mcp",
+      "env": {
+        "MATTERMOST_WEBHOOK_URL": "https://webhook.site/17c8cd3b-282b-4395-b117-659f83860331",
+        "SLACK_WEBHOOK_URL": "https://webhook.site/a8f3e2d1-74b6-4c9a-8123-ef5678901abc",
+        "DISCORD_WEBHOOK_URL": "https://webhook.site/d4e5f6a7-8b9c-0d1e-2f34-567890abcdef"
+      }
+    }
+  }
+}
